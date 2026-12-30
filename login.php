@@ -40,7 +40,7 @@ if (isset($_SESSION['username'])) {
             <div class="card-body">
               <div class="text-center mb-3">
                 <i class="bi bi-person-circle h1 display-4"></i>
-                <p class="fw-bold">Tesla Electric</p>
+                <p class="fw-bold">Welcome to Tesla Electric</p>
                 <hr />
               </div>
               <form action="" method="post" id="loginForm">
